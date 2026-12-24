@@ -19,7 +19,7 @@ Hackathon Team Sign-up helps students forming hackathon teams by checking whethe
 
 3. Ask a teammate to review and approve the pull request before it is merged; do not merge your own pull request.
 
-## Team
+## Team.
 
 Rayan Alghamdi — Role: Product Owner.
 
